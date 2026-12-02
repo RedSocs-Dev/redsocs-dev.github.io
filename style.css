@@ -502,3 +502,37 @@
     cursor: pointer;
     transform: scale(1.1);
 }
+
+.description-apropos {
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.5;
+    padding-bottom: 40px;
+    max-width: 1000px;
+    margin-top:10px;
+}
+
+.description-apropos-premier {
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    line-height: 1.5;
+    padding-bottom: 40px;
+    max-width: 1000px;
+    margin-top:150px;
+}
+
+.titre-a-propos {
+    font-size: 100px;
+    color: #000;
+    font-family: 'Poppins', sans-serif;
+}
+
+.image-de-moi {
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    margin-top: 40px;
+    display: block;
+    margin-left: auto; 
+    object-fit: cover; 
+}
