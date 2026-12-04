@@ -339,8 +339,8 @@ body {
 }
 
 .projets {
-    margin-top: 50px;
-    margin-left: 100px;
+    margin-top: 0px;
+    margin-left: 70px;
     margin-right: 100px;
     margin-bottom: 40px;
     padding: 10px;
@@ -565,3 +565,13 @@ body {
 
 }
 
+.presentation2 {
+    margin-left: 100px;
+    margin-top: 130px;
+    margin-bottom: 0;
+    display: flex;
+}
+
+.presentation2 .nom {
+    margin-bottom: 20;
+}
