@@ -1,7 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
-* {
-    margin: 0;
-    padding: 0;
+
+body {
     background-color: #fff;
 }
 
@@ -9,8 +8,18 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding-top: 40px;
-    padding-bottom: 30px;
+    padding: 25px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-sizing: border-box;
+    z-index: 9999;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(0, 26, 255, 0.10);
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.04);
 }
 
 .menu_objets {
@@ -57,7 +66,7 @@
 
 .presentation {
     margin-left: 100px;
-    margin-top: 70px;
+    margin-top: 170px;
     display: flex;
 }
 
@@ -189,6 +198,11 @@
     border-radius: 14px;
     border: 2px solid #dadada;
     padding: 10px;
+    transition: transform 0.3s ease;
+}
+
+.competence:hover {
+    transform: scale(1.1)
 }
 
 .titre-competences {
@@ -215,6 +229,7 @@
 .competence {
     flex: 1;
     padding: 25px 15px;
+    transition: transform 0.3s ease;
 }
 
 .competence:not(:last-child) {
